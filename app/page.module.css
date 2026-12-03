@@ -1,0 +1,95 @@
+.home {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  margin: 32px 0 28px;
+}
+
+.header h1 {
+  font-size: 32px;
+  margin: 0 0 6px;
+  color: #0f766e;
+}
+
+.header p {
+  margin: 0;
+  color: #527c78;
+  font-size: 16px;
+}
+
+.today {
+  margin-bottom: 28px;
+}
+
+.tips,
+.archive {
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.tips h3,
+.archive h3 {
+  margin: 0 0 14px;
+  font-size: 18px;
+  color: #0f766e;
+}
+
+.tips ul {
+  margin: 0;
+  padding-left: 20px;
+  color: #3b6a65;
+  font-size: 15px;
+}
+
+.tips li {
+  margin-bottom: 8px;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  padding: 16px;
+  border-radius: 16px;
+  background: #f0fdfa;
+  margin-bottom: 12px;
+  transition: background 0.15s ease;
+}
+
+.card:active {
+  background: #ccfbf1;
+}
+
+.epTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #115e59;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.meta {
+  font-size: 13px;
+  color: #689593;
+}
+
+.footer {
+  text-align: center;
+  color: #8da9a6;
+  font-size: 13px;
+  padding: 20px 0 40px;
+}
