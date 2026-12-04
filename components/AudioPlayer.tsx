@@ -1,26 +1,40 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, forwardRef, useImperativeHandle } from "react";
 
 interface AudioPlayerProps {
   src: string;
   title: string;
   artist?: string;
   episodeId: string;
+  onTimeUpdate?: (currentTime: number) => void;
+  onPlayingChange?: (playing: boolean) => void;
 }
 
-export default function AudioPlayer({
-  src,
-  title,
-  artist = "通勤英语 · Commute English",
-  episodeId,
-}: AudioPlayerProps) {
+export interface AudioPlayerRef {
+  seek: (time: number) => void;
+}
+
+export default forwardRef<AudioPlayerRef, AudioPlayerProps>(function AudioPlayer(
+  { src, title, artist = "通勤英语 · Commute English", episodeId, onTimeUpdate, onPlayingChange },
+  ref,
+) {
   const audioRef = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false);
   const [current, setCurrent] = useState(0);
   const [duration, setDuration] = useState(0);
   const [loaded, setLoaded] = useState(false);
   const storageKey = `playback-${episodeId}`;
+
+  useImperativeHandle(ref, () => ({
+    seek: (time: number) => {
+      const audio = audioRef.current;
+      if (!audio) return;
+      audio.currentTime = time;
+      setCurrent(time);
+      onTimeUpdate?.(time);
+    },
+  }));
 
   useEffect(() => {
     const audio = audioRef.current;
@@ -41,16 +55,24 @@ export default function AudioPlayer({
     };
     const onTime = () => {
       setCurrent(audio.currentTime);
+      onTimeUpdate?.(audio.currentTime);
       if (Math.floor(audio.currentTime) % 5 === 0) {
         localStorage.setItem(storageKey, String(audio.currentTime));
       }
     };
     const onEnded = () => {
       setPlaying(false);
+      onPlayingChange?.(false);
       localStorage.removeItem(storageKey);
     };
-    const onPlay = () => setPlaying(true);
-    const onPause = () => setPlaying(false);
+    const onPlay = () => {
+      setPlaying(true);
+      onPlayingChange?.(true);
+    };
+    const onPause = () => {
+      setPlaying(false);
+      onPlayingChange?.(false);
+    };
 
     audio.addEventListener("loadedmetadata", onLoaded);
     audio.addEventListener("timeupdate", onTime);
@@ -65,7 +87,7 @@ export default function AudioPlayer({
       audio.removeEventListener("play", onPlay);
       audio.removeEventListener("pause", onPause);
     };
-  }, [src, storageKey]);
+  }, [src, storageKey, onTimeUpdate, onPlayingChange]);
 
   useEffect(() => {
     if ("mediaSession" in navigator && audioRef.current) {
@@ -102,6 +124,7 @@ export default function AudioPlayer({
     if (!audio) return;
     audio.currentTime = value;
     setCurrent(value);
+    onTimeUpdate?.(value);
   };
 
   const rewind = () => {
@@ -301,4 +324,4 @@ export default function AudioPlayer({
       `}</style>
     </div>
   );
-}
+});

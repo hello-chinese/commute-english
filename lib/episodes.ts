@@ -1,3 +1,21 @@
+export interface Cue {
+  id: number;
+  start: number;
+  end: number;
+  text: string;
+  lang: "zh" | "en";
+  section: string;
+}
+
+export interface CueFile {
+  version: number;
+  episodeId: string;
+  title: string;
+  rate: string;
+  duration: number;
+  cues: Cue[];
+}
+
 export interface Episode {
   id: string;
   title: string;
@@ -5,6 +23,7 @@ export interface Episode {
   duration: string;
   audio: string;
   description: string;
+  cues: string;
   transcript: { time: string; text: string }[];
 }
 
@@ -16,7 +35,8 @@ export const episodes: Episode[] = [
     duration: "约 32 分钟",
     audio: "/audio/episode-01.mp3",
     description:
-      "本期在通勤路上复习过去一周学过的 7 个核心块：I'm / You're / It's、I like / I want、this / that，以及 What's up?。全程用中文讲解，英文举例，穿插 6–8 秒留白，让你可以开口跟读或回答。",
+      "本期在通勤路上复习过去一周学过的 7 个核心块：I'm / You're / It's、I like / I want、this / that，以及 What's this / What's that / What's up?。全程用中文讲解，英文举例，穿插 6–8 秒留白，让你可以开口跟读或回答。",
+    cues: "/episodes/episode-01-cues.json",
     transcript: [
       { time: "00:00", text: "开场：这期怎么听、怎么练。" },
       { time: "01:30", text: "英语是结果先行：先抛核心词，再补背景。" },
