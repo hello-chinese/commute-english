@@ -1,10 +1,12 @@
 import Link from "next/link";
 import AudioPlayer from "@/components/AudioPlayer";
 import { episodes } from "@/lib/episodes";
+import { loadCues } from "@/lib/cues";
 import styles from "./page.module.css";
 
-export default function HomePage() {
+export default async function HomePage() {
   const latest = episodes[0];
+  const cueData = await loadCues(latest.id);
 
   return (
     <main className={styles.home}>
@@ -18,6 +20,7 @@ export default function HomePage() {
           src={latest.audio}
           title={latest.title}
           episodeId={latest.id}
+          cues={cueData?.cues ?? []}
         />
       </section>
 

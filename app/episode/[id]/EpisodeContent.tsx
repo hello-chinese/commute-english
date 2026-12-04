@@ -4,18 +4,21 @@ import { useRef, useState } from "react";
 import AudioPlayer from "@/components/AudioPlayer";
 import type { AudioPlayerRef } from "@/components/AudioPlayer";
 import Transcript from "@/components/Transcript";
-import type { Episode, Cue } from "@/lib/episodes";
+import { toTranscriptCues, type SentenceCue } from "@/lib/cues";
+import type { Episode } from "@/lib/episodes";
 import styles from "./page.module.css";
 
 interface EpisodeContentProps {
   episode: Episode;
-  cues: Cue[];
+  cues: SentenceCue[];
 }
 
 export default function EpisodeContent({ episode, cues }: EpisodeContentProps) {
   const playerRef = useRef<AudioPlayerRef>(null);
   const [currentTime, setCurrentTime] = useState(0);
   const [playing, setPlaying] = useState(false);
+
+  const transcriptCues = toTranscriptCues(cues);
 
   return (
     <>
@@ -24,6 +27,7 @@ export default function EpisodeContent({ episode, cues }: EpisodeContentProps) {
         src={episode.audio}
         title={episode.title}
         episodeId={episode.id}
+        cues={cues}
         onTimeUpdate={(time) => setCurrentTime(time)}
         onPlayingChange={(p) => setPlaying(p)}
       />
@@ -37,7 +41,7 @@ export default function EpisodeContent({ episode, cues }: EpisodeContentProps) {
       </section>
 
       <Transcript
-        cues={cues}
+        cues={transcriptCues}
         currentTime={currentTime}
         playing={playing}
         onSeek={(time) => {

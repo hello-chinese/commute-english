@@ -1,56 +1,56 @@
 .home {
   max-width: 640px;
   margin: 0 auto;
-  padding: 20px;
+  padding: 16px 16px 40px;
   min-height: 100vh;
 }
 
 .header {
   text-align: center;
-  margin: 32px 0 28px;
+  margin: 16px 0 14px;
 }
 
 .header h1 {
-  font-size: 32px;
-  margin: 0 0 6px;
+  font-size: 26px;
+  margin: 0 0 4px;
   color: #0f766e;
 }
 
 .header p {
   margin: 0;
   color: #527c78;
-  font-size: 16px;
+  font-size: 14px;
 }
 
 .today {
-  margin-bottom: 28px;
+  margin-bottom: 20px;
 }
 
 .tips,
 .archive {
   background: #fff;
   border-radius: 20px;
-  padding: 20px;
-  margin-bottom: 20px;
+  padding: 16px;
+  margin-bottom: 16px;
   box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
 }
 
 .tips h3,
 .archive h3 {
-  margin: 0 0 14px;
-  font-size: 18px;
+  margin: 0 0 12px;
+  font-size: 17px;
   color: #0f766e;
 }
 
 .tips ul {
   margin: 0;
-  padding-left: 20px;
+  padding-left: 18px;
   color: #3b6a65;
-  font-size: 15px;
+  font-size: 14px;
 }
 
 .tips li {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .list {
@@ -63,10 +63,10 @@
   display: block;
   text-decoration: none;
   color: inherit;
-  padding: 16px;
+  padding: 14px;
   border-radius: 16px;
   background: #f0fdfa;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
   transition: background 0.15s ease;
 }
 
@@ -75,11 +75,11 @@
 }
 
 .epTitle {
-  font-size: 16px;
+  font-size: 15px;
   font-weight: 600;
   color: #115e59;
   line-height: 1.4;
-  margin-bottom: 6px;
+  margin-bottom: 4px;
 }
 
 .meta {
@@ -91,5 +91,5 @@
   text-align: center;
   color: #8da9a6;
   font-size: 13px;
-  padding: 20px 0 40px;
+  padding: 8px 0 24px;
 }
