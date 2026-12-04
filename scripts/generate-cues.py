@@ -263,18 +263,30 @@ def build_cues(
     total_pause = sum(seg.pause_seconds for seg in segments if seg.type == "pause")
 
     generated_speech = 0.0
+    speech_segment_count = 0
     for i, seg in enumerate(segments):
         if seg.type == "pause":
             continue
+        speech_segment_count += 1
         words = word_results[i] or []
         if words:
             generated_speech += words[-1].end
 
+    # The original edge-tts MP3 files contain trailing silence after each
+    # speech clip (about 0.2-1.0s). When concatenated, this silence adds up
+    # and was previously absorbed by a single global speech scale, which
+    # stretched every word and made the displayed text lag behind the audio
+    # in the middle of the episode. Instead, we keep the word timings at the
+    # natural TTS rate (scale ~1.0) and add an estimated per-segment trailing
+    # silence so the cue boundaries match the real MP3 duration.
     target_speech = mp3_duration - total_pause
-    scale = target_speech / generated_speech if generated_speech > 0 else 1.0
+    extra_time = max(0.0, target_speech - generated_speech)
+    trailing_silence = extra_time / speech_segment_count if speech_segment_count > 0 else 0.0
+    scale = 1.0
 
     print(f"MP3 duration: {mp3_duration:.1f}s, total pause: {total_pause}s")
     print(f"Generated speech: {generated_speech:.1f}s, target speech: {target_speech:.1f}s")
+    print(f"Trailing silence per speech segment: {trailing_silence:.3f}s")
     print(f"Speech scale factor: {scale:.4f}")
 
     cues: List[SentenceCue] = []
@@ -302,7 +314,7 @@ def build_cues(
         if not words:
             placeholder_duration = 0.05 * scale
             seg_start = cursor
-            seg_end = cursor + placeholder_duration + absorbed_pause
+            seg_end = cursor + placeholder_duration + absorbed_pause + trailing_silence
             cues.append(
                 SentenceCue(
                     index=seg.index,
@@ -327,7 +339,7 @@ def build_cues(
         raw_end = words[-1].end
         scaled_duration = raw_end * scale
         seg_start = cursor
-        seg_end = cursor + scaled_duration + absorbed_pause
+        seg_end = cursor + scaled_duration + absorbed_pause + trailing_silence
         cues.append(
             SentenceCue(
                 index=seg.index,
@@ -423,19 +435,12 @@ def main():
         ) + sum(
             seg.pause_seconds for seg in parsed.segments if seg.type == "pause"
         )
-        scale = 1.0
     else:
         mp3_duration = get_mp3_duration(mp3_path)
-        total_pause = sum(
-            seg.pause_seconds for seg in parsed.segments if seg.type == "pause"
-        )
-        generated_speech = sum(
-            (word_results[i] or [])[-1].end if word_results[i] else 0.0
-            for i, seg in enumerate(parsed.segments)
-            if seg.type != "pause"
-        )
-        target_speech = mp3_duration - total_pause
-        scale = target_speech / generated_speech if generated_speech > 0 else 1.0
+
+    # Words keep their natural TTS timing (scale 1.0); any extra MP3 duration
+    # comes from per-segment trailing silence handled inside build_cues.
+    scale = 1.0
 
     cues = build_cues(parsed.segments, word_results, mp3_duration)
     data = serialize_cues(cues, episode_id, mp3_duration, scale, parsed.title)
