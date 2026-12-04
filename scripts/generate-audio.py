@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """
-Generate Episode 1 audio from the markdown script.
+Generate episode audio from the markdown script.
 Dependencies:
   pip install edge-tts
   ffmpeg (system package)
 
 Usage:
   python scripts/generate-audio.py public/episodes/episode-01-script.md public/audio/episode-01.mp3
+  python scripts/generate-audio.py public/episodes/episode-01-script.md public/audio/episode-01.mp3 +20%
 """
 
 import asyncio
@@ -15,7 +16,6 @@ import re
 import subprocess
 import sys
 import tempfile
-from pathlib import Path
 
 CN_VOICE = "zh-CN-XiaoxiaoNeural"
 EN_VOICE = "en-US-JennyNeural"
@@ -67,13 +67,13 @@ def parse_script(path: str):
     return title, segments
 
 
-async def generate_speech(text: str, voice: str, out_path: str):
+async def generate_speech(text: str, voice: str, out_path: str, rate: str):
     proc = await asyncio.create_subprocess_exec(
         "edge-tts",
         "--voice", voice,
+        "--rate", rate,
         "--text", text,
         "--write-media", out_path,
-        "--write-subtitles", out_path + ".srt",
         stdout=subprocess.DEVNULL,
         stderr=subprocess.PIPE,
     )
@@ -117,13 +117,14 @@ def concatenate_files(file_list: list, output: str):
     os.remove(list_path)
 
 
-async def main(script_path: str, output_path: str):
+async def main(script_path: str, output_path: str, rate: str):
     output_path = os.path.abspath(output_path)
     os.makedirs(os.path.dirname(output_path), exist_ok=True)
 
     title, segments = parse_script(script_path)
     print(f"Title: {title}")
     print(f"Segments: {len(segments)}")
+    print(f"TTS rate: {rate}")
 
     with tempfile.TemporaryDirectory() as tmpdir:
         files: list[str] = []
@@ -155,6 +156,7 @@ async def main(script_path: str, output_path: str):
                         text,
                         CN_VOICE if lang == "zh" else EN_VOICE,
                         out,
+                        rate,
                     )
                     for lang, text, out in batch
                 ]
@@ -168,9 +170,11 @@ async def main(script_path: str, output_path: str):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
+    if len(sys.argv) < 3:
         script = sys.argv[0]
-        print(f"Usage: python {script} <script.md> <output.mp3>")
+        print(f"Usage: python {script} <script.md> <output.mp3> [rate]")
+        print(f"  rate: edge-tts speech rate, e.g. +0%, +20% (default: +0%)")
         sys.exit(1)
 
-    asyncio.run(main(sys.argv[1], sys.argv[2]))
+    rate = sys.argv[3] if len(sys.argv) > 3 else "+0%"
+    asyncio.run(main(sys.argv[1], sys.argv[2], rate))

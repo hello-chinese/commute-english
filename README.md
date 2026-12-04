@@ -9,6 +9,8 @@
 - **移动优先**：首页直接显示当天最新课程，有一个很大的播放/暂停按钮。
 - **断点续播**：自动记录每节课的播放位置到 localStorage，下次访问自动续播。
 - **锁屏/通知控制**：使用 Media Session API，手机锁屏也能看到标题和控制按钮。
+- **同步文稿**：单节课页面显示完整文稿，播放时高亮并自动滚动到当前句子，停顿期间也保持高亮，方便跟读。
+- **点击跳转**：点击文稿中的任意句子，音频会跳转到对应位置。
 - **课程文稿**：每节课都有中文讲解要点与英文例句。
 - ** Feynman 式留白**：音频中预留 6–8 秒停顿，让你在路上开口回答。
 
@@ -88,7 +90,15 @@ npx serve dist
    - 英文：`en-US-JennyNeural`
    - 输出：64 kbps 单声道 MP3
 
-3. **登记课程**：在 `lib/episodes.ts` 里添加一条记录：
+3. **生成同步文稿时间轴**：
+
+   ```bash
+   python3 scripts/generate-cues.py public/episodes/episode-02-script.md public/episodes/episode-02-cues.json
+   ```
+
+   这会使用 edge-tts 的 `SentenceBoundary` 元数据，计算每一句的开始/结束时间，并自动把紧跟的 [PAUSE] 停顿合并到前一句的显示区间，让“留白”期间句子保持高亮。
+
+4. **登记课程**：在 `lib/episodes.ts` 里添加一条记录：
 
    ```typescript
    {
@@ -97,6 +107,7 @@ npx serve dist
      date: "2026-12-04",
      duration: "约 35 分钟",
      audio: "/audio/episode-02.mp3",
+     cues: "/episodes/episode-02-cues.json",
      description: "课程简介",
      transcript: [
        { time: "00:00", text: "开场" },
@@ -105,7 +116,7 @@ npx serve dist
    }
    ```
 
-4. **构建并提交**：
+5. **构建并提交**：
 
    ```bash
    npm run build
@@ -121,16 +132,20 @@ npx serve dist
 ```
 app/                    # Next.js App Router 页面
   page.tsx              # 首页（最新课程 + 大播放器）
-  episode/[id]/page.tsx # 单节课页面（播放器 + 文稿）
+  episode/[id]/         # 单节课页面
+    page.tsx            # 页面入口
+    EpisodeContent.tsx  # 播放器 + 同步文稿（client component）
 components/
   AudioPlayer.tsx       # 大按钮播放器（localStorage + Media Session API）
+  Transcript.tsx        # 同步高亮文稿，支持点击跳转
 lib/
   episodes.ts           # 课程数据
 public/
   audio/                # MP3 音频
-  episodes/             # 课程脚本（Markdown）
+  episodes/             # 课程脚本（Markdown）+ 同步时间轴 JSON
 scripts/
   generate-audio.py     # edge-tts + ffmpeg 音频生成脚本
+  generate-cues.py      # 从脚本生成句子级时间轴 JSON
 ```
 
 ## 第一课在哪里？
