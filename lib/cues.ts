@@ -1,3 +1,5 @@
+import type { Cue } from "@/lib/episodes";
+
 export interface WordCue {
   text: string;
   start: number;
@@ -6,7 +8,8 @@ export interface WordCue {
 
 export interface SentenceCue {
   id: number;
-  type: "zh" | "en";
+  lang: "zh" | "en";
+  section: string;
   start: number;
   end: number;
   text: string;
@@ -14,9 +17,11 @@ export interface SentenceCue {
 }
 
 export interface CueData {
+  version: number;
   episodeId: string;
-  mp3Duration?: number;
-  speechScale?: number;
+  title: string;
+  mp3Duration: number;
+  speechScale: number;
   cues: SentenceCue[];
 }
 
@@ -29,6 +34,17 @@ export async function loadCues(episodeId: string): Promise<CueData | null> {
     default:
       return null;
   }
+}
+
+export function toTranscriptCues(sentenceCues: SentenceCue[]): Cue[] {
+  return sentenceCues.map((c) => ({
+    id: c.id,
+    start: c.start,
+    end: c.end,
+    text: c.text,
+    lang: c.lang,
+    section: c.section,
+  }));
 }
 
 export function findCueForTime(
@@ -44,13 +60,7 @@ export function findCueForTime(
       return cue;
     }
   }
-  // During a gap (e.g. a [PAUSE] that is not itself a cue), show the previous line.
-  let previous: SentenceCue | null = cues[0];
-  for (const cue of cues) {
-    if (time < cue.start) break;
-    previous = cue;
-  }
-  return previous;
+  return cues[cues.length - 1];
 }
 
 export function findWordForTime(cue: SentenceCue, time: number): number {

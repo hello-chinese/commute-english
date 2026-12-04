@@ -1,19 +1,24 @@
 import Link from "next/link";
-import { episodes, getEpisode, type Cue } from "@/lib/episodes";
+import { episodes, getEpisode } from "@/lib/episodes";
+import { loadCues } from "@/lib/cues";
 import { notFound } from "next/navigation";
 import EpisodeContent from "./EpisodeContent";
 import styles from "./page.module.css";
-
-import cueData from "@/public/episodes/episode-01-cues.json";
 
 export function generateStaticParams() {
   return episodes.map((ep) => ({ id: ep.id }));
 }
 
-export default async function EpisodePage({ params }: { params: Promise<{ id: string }> }) {
+export default async function EpisodePage({
+  params,
+}: {
+  params: Promise<{ id: string }>;
+}) {
   const { id } = await params;
   const ep = getEpisode(id);
   if (!ep) notFound();
+
+  const cueData = await loadCues(id);
 
   return (
     <main className={styles.episodePage}>
@@ -21,7 +26,7 @@ export default async function EpisodePage({ params }: { params: Promise<{ id: st
         ← 返回首页
       </Link>
 
-      <EpisodeContent episode={ep} cues={cueData.cues as Cue[]} />
+      <EpisodeContent episode={ep} cues={cueData?.cues ?? []} />
     </main>
   );
 }

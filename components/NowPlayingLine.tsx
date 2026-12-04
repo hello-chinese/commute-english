@@ -13,7 +13,6 @@ interface NowPlayingLineProps {
 export default function NowPlayingLine({
   cues,
   currentTime,
-  playing,
 }: NowPlayingLineProps) {
   const cue = useMemo(
     () => findCueForTime(cues, currentTime),
@@ -32,7 +31,7 @@ export default function NowPlayingLine({
     );
   }
 
-  const isEnglish = cue.type === "en";
+  const isEnglish = cue.lang === "en";
 
   return (
     <div className={styles.wrap} aria-live="polite">

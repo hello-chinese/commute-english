@@ -1,11 +1,14 @@
 {
+  "version": 2,
   "episodeId": "01",
+  "title": "通勤英语 · 第1课",
   "mp3Duration": 1906.896,
   "speechScale": 1.279269,
   "cues": [
     {
       "id": 0,
-      "type": "zh",
+      "lang": "zh",
+      "section": "开场：这期怎么听、怎么练",
       "start": 0.0,
       "end": 14.52,
       "text": "你好，欢迎来到通勤英语。我是你的陪练。这节课是复习课，我们会在通勤路上把过去一周学过的七个核心块再串一遍。",
@@ -189,7 +192,8 @@
     },
     {
       "id": 1,
-      "type": "zh",
+      "lang": "zh",
+      "section": "开场：这期怎么听、怎么练",
       "start": 14.52,
       "end": 25.537,
       "text": "这七个核心块是：I'm / I am，You're，It's，I like，I want，this / that，以及 What's this / What's that / What's up?",
@@ -313,7 +317,8 @@
     },
     {
       "id": 2,
-      "type": "zh",
+      "lang": "zh",
+      "section": "开场：这期怎么听、怎么练",
       "start": 25.537,
       "end": 43.623,
       "text": "听的时候，不用记笔记，不用背单词。我们的目标是建立一种\"声音到意思\"的直接反应。听见 I'm happy，你就知道\"我挺开心的\"；听见 What's up?，你就知道\"最近怎么样\"。",
@@ -517,7 +522,8 @@
     },
     {
       "id": 3,
-      "type": "zh",
+      "lang": "zh",
+      "section": "开场：这期怎么听、怎么练",
       "start": 43.623,
       "end": 63.1,
       "text": "我会在每个小节后留一个短短的提问时间，大概是六七秒。你听到问题后，不用在脑子里翻译成中文，直接开口说出英文核心词。我们在开车、坐地铁、走路都可以练。",
@@ -736,7 +742,8 @@
     },
     {
       "id": 4,
-      "type": "zh",
+      "lang": "zh",
+      "section": "开场：这期怎么听、怎么练",
       "start": 63.1,
       "end": 68.617,
       "text": "好，准备好了吗？我们从一个最重要的观念开始。",
@@ -795,7 +802,8 @@
     },
     {
       "id": 5,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 68.617,
       "end": 79.347,
       "text": "先讲一个贯穿今天所有内容的核心思路：英语说话，是把最重要的信息先丢出来，然后再补背景。",
@@ -929,7 +937,8 @@
     },
     {
       "id": 6,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 79.347,
       "end": 95.881,
       "text": "比如中国人想说\"我累了\"，脑子里可能先出现\"我\"、\"累\"、然后\"是\"。但英语不是\"I am tired\"吗？是的，但这个顺序其实也是一种\"结果先行\"。",
@@ -1103,7 +1112,8 @@
     },
     {
       "id": 7,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 95.881,
       "end": 116.909,
       "text": "你想告诉对方你现在的状态，最重要的词是 tired。所以英语里先摆出来：I'm tired。如果还要加背景，比如\"因为我昨天没睡好\"，就往后加：I'm tired because I didn't sleep well last night。",
@@ -1337,7 +1347,8 @@
     },
     {
       "id": 8,
-      "type": "en",
+      "lang": "en",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 116.909,
       "end": 117.997,
       "text": "I'm tired.",
@@ -1356,7 +1367,8 @@
     },
     {
       "id": 9,
-      "type": "en",
+      "lang": "en",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 117.997,
       "end": 121.259,
       "text": "I'm tired because I didn't sleep well last night.",
@@ -1410,7 +1422,8 @@
     },
     {
       "id": 10,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 121.259,
       "end": 137.537,
       "text": "再比如\"我在这儿\"。核心意思是\"我在\"。英语就是 I'm in。如果要加地点，再补：I'm in Beijing. I'm in the car. I'm in the office.",
@@ -1574,7 +1587,8 @@
     },
     {
       "id": 11,
-      "type": "en",
+      "lang": "en",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 137.537,
       "end": 138.385,
       "text": "I'm in.",
@@ -1593,7 +1607,8 @@
     },
     {
       "id": 12,
-      "type": "en",
+      "lang": "en",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 138.385,
       "end": 139.744,
       "text": "I'm in Beijing.",
@@ -1617,7 +1632,8 @@
     },
     {
       "id": 13,
-      "type": "en",
+      "lang": "en",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 139.744,
       "end": 141.055,
       "text": "I'm in the car.",
@@ -1646,7 +1662,8 @@
     },
     {
       "id": 14,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第1段 · 英语是\"结果先行\"",
       "start": 141.055,
       "end": 149.595,
       "text": "所以记住：先抛核心，再补细节。这个观念和接下来所有句子都有关。",
@@ -1735,7 +1752,8 @@
     },
     {
       "id": 15,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 149.595,
       "end": 161.972,
       "text": "第一个核心块：I'm，也就是 I am 的缩读。I'm 像一块小积木，后面可以直接跟上状态、身份或者位置。",
@@ -1864,7 +1882,8 @@
     },
     {
       "id": 16,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 161.972,
       "end": 171.358,
       "text": "状态就是你现在怎么样。I'm good. I'm tired. I'm busy. I'm happy.",
@@ -1943,7 +1962,8 @@
     },
     {
       "id": 17,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 171.358,
       "end": 172.286,
       "text": "I'm good.",
@@ -1962,7 +1982,8 @@
     },
     {
       "id": 18,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 172.286,
       "end": 173.373,
       "text": "I'm tired.",
@@ -1981,7 +2002,8 @@
     },
     {
       "id": 19,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 173.373,
       "end": 174.412,
       "text": "I'm busy.",
@@ -2000,7 +2022,8 @@
     },
     {
       "id": 20,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 174.412,
       "end": 175.436,
       "text": "I'm happy.",
@@ -2019,7 +2042,8 @@
     },
     {
       "id": 21,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 175.436,
       "end": 184.231,
       "text": "身份就是你是谁、你做什么。I'm a driver. I'm a teacher. I'm a dad.",
@@ -2118,7 +2142,8 @@
     },
     {
       "id": 22,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 184.231,
       "end": 185.43,
       "text": "I'm a driver.",
@@ -2142,7 +2167,8 @@
     },
     {
       "id": 23,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 185.43,
       "end": 186.677,
       "text": "I'm a teacher.",
@@ -2166,7 +2192,8 @@
     },
     {
       "id": 24,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 186.677,
       "end": 187.781,
       "text": "I'm a dad.",
@@ -2190,7 +2217,8 @@
     },
     {
       "id": 25,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 187.781,
       "end": 195.296,
       "text": "位置就是你在哪里。I'm at home. I'm in the car. I'm here.",
@@ -2264,7 +2292,8 @@
     },
     {
       "id": 26,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 195.296,
       "end": 196.416,
       "text": "I'm at home.",
@@ -2288,7 +2317,8 @@
     },
     {
       "id": 27,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 196.416,
       "end": 197.727,
       "text": "I'm in the car.",
@@ -2317,7 +2347,8 @@
     },
     {
       "id": 28,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 197.727,
       "end": 198.671,
       "text": "I'm here.",
@@ -2336,7 +2367,8 @@
     },
     {
       "id": 29,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 198.671,
       "end": 210.152,
       "text": "注意，I'm 后面跟的词不需要解释成中文的\"是\"，它更像一种\"连接词\"，把前面的 I 和后面的内容粘在一起。",
@@ -2495,9 +2527,10 @@
     },
     {
       "id": 30,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 210.152,
-      "end": 218.659,
+      "end": 225.659,
       "text": "来，第一个问题，请你直接说出英文。题目是：你最近挺好的，怎么说？",
       "words": [
         {
@@ -2589,7 +2622,8 @@
     },
     {
       "id": 31,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 225.659,
       "end": 226.587,
       "text": "I'm good.",
@@ -2608,7 +2642,8 @@
     },
     {
       "id": 32,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 226.587,
       "end": 233.111,
       "text": "对，I'm good。不用想\"我是好的\"，直接就是\"我挺好的\"。",
@@ -2682,9 +2717,10 @@
     },
     {
       "id": 33,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 233.111,
-      "end": 237.173,
+      "end": 244.173,
       "text": "第二题：你正在开车，说\"我在车里\"。",
       "words": [
         {
@@ -2741,7 +2777,8 @@
     },
     {
       "id": 34,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 244.173,
       "end": 245.484,
       "text": "I'm in the car.",
@@ -2770,7 +2807,8 @@
     },
     {
       "id": 35,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 245.484,
       "end": 251.576,
       "text": "很好，I'm in the car。先丢出 I'm in，再补 the car。",
@@ -2849,9 +2887,10 @@
     },
     {
       "id": 36,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 251.576,
-      "end": 256.07,
+      "end": 263.07,
       "text": "第三题：你的身份是一位父亲，怎么说？",
       "words": [
         {
@@ -2913,7 +2952,8 @@
     },
     {
       "id": 37,
-      "type": "en",
+      "lang": "en",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 263.07,
       "end": 264.173,
       "text": "I'm a dad.",
@@ -2937,7 +2977,8 @@
     },
     {
       "id": 38,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第2段 · I'm / I am：状态、身份、位置",
       "start": 264.173,
       "end": 266.012,
       "text": "对，I'm a dad。",
@@ -2966,7 +3007,8 @@
     },
     {
       "id": 39,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 266.012,
       "end": 273.608,
       "text": "第二个核心块：You're，也就是 You are 的缩读。You're 是 I'm 的\"对方版\"。",
@@ -3045,7 +3087,8 @@
     },
     {
       "id": 40,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 273.608,
       "end": 278.629,
       "text": "状态：You're good. You're late. You're right.",
@@ -3089,7 +3132,8 @@
     },
     {
       "id": 41,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 278.629,
       "end": 279.62,
       "text": "You're good.",
@@ -3108,7 +3152,8 @@
     },
     {
       "id": 42,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 279.62,
       "end": 280.66,
       "text": "You're late.",
@@ -3127,7 +3172,8 @@
     },
     {
       "id": 43,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 280.66,
       "end": 281.715,
       "text": "You're right.",
@@ -3146,7 +3192,8 @@
     },
     {
       "id": 44,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 281.715,
       "end": 286.017,
       "text": "身份：You're a student. You're a friend.",
@@ -3190,7 +3237,8 @@
     },
     {
       "id": 45,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 286.017,
       "end": 287.344,
       "text": "You're a student.",
@@ -3214,7 +3262,8 @@
     },
     {
       "id": 46,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 287.344,
       "end": 288.623,
       "text": "You're a friend.",
@@ -3238,7 +3287,8 @@
     },
     {
       "id": 47,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 288.623,
       "end": 294.476,
       "text": "位置：You're here. You're in Shanghai. You're at work.",
@@ -3292,7 +3342,8 @@
     },
     {
       "id": 48,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 294.476,
       "end": 295.499,
       "text": "You're here.",
@@ -3311,7 +3362,8 @@
     },
     {
       "id": 49,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 295.499,
       "end": 296.89,
       "text": "You're in Shanghai.",
@@ -3335,7 +3387,8 @@
     },
     {
       "id": 50,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 296.89,
       "end": 298.058,
       "text": "You're at work.",
@@ -3359,7 +3412,8 @@
     },
     {
       "id": 51,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 298.058,
       "end": 315.424,
       "text": "注意一个细节：You're good 在不同的语气里可以是\"你挺好的\"，也可以是\"你真棒\"，还可以是\"你没问题\"。因为英语不是靠词对词翻译，而是靠整块的语感和语气。",
@@ -3578,9 +3632,10 @@
     },
     {
       "id": 52,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 315.424,
-      "end": 322.652,
+      "end": 329.652,
       "text": "来，请直接说出英文。题目：你朋友来晚了，你说\"你迟到了\"。",
       "words": [
         {
@@ -3662,7 +3717,8 @@
     },
     {
       "id": 53,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 329.652,
       "end": 330.691,
       "text": "You're late.",
@@ -3681,7 +3737,8 @@
     },
     {
       "id": 54,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 330.691,
       "end": 332.322,
       "text": "对，You're late。",
@@ -3705,9 +3762,10 @@
     },
     {
       "id": 55,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 332.322,
-      "end": 336.368,
+      "end": 343.368,
       "text": "第二题：朋友说得对，你说\"你说得对\"。",
       "words": [
         {
@@ -3774,7 +3832,8 @@
     },
     {
       "id": 56,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 343.368,
       "end": 344.423,
       "text": "You're right.",
@@ -3793,7 +3852,8 @@
     },
     {
       "id": 57,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 344.423,
       "end": 346.31,
       "text": "很好，You're right。",
@@ -3822,9 +3882,10 @@
     },
     {
       "id": 58,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 346.31,
-      "end": 350.308,
+      "end": 357.308,
       "text": "第三题：你的朋友在上海，怎么说？",
       "words": [
         {
@@ -3866,7 +3927,8 @@
     },
     {
       "id": 59,
-      "type": "en",
+      "lang": "en",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 357.308,
       "end": 358.699,
       "text": "You're in Shanghai.",
@@ -3890,7 +3952,8 @@
     },
     {
       "id": 60,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第3段 · You're：你（是/在/有某种状态）",
       "start": 358.699,
       "end": 360.746,
       "text": "对，You're in Shanghai。",
@@ -3919,7 +3982,8 @@
     },
     {
       "id": 61,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 360.746,
       "end": 373.363,
       "text": "第三个核心块：It's。It 可以指东西、天气、时间、距离，也可以指一件事。所以 It's 是个万能块。",
@@ -4038,7 +4102,8 @@
     },
     {
       "id": 62,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 373.363,
       "end": 378.72,
       "text": "天气：It's sunny. It's cold. It's hot.",
@@ -4082,7 +4147,8 @@
     },
     {
       "id": 63,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 378.72,
       "end": 379.791,
       "text": "It's sunny.",
@@ -4101,7 +4167,8 @@
     },
     {
       "id": 64,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 379.791,
       "end": 380.815,
       "text": "It's cold.",
@@ -4120,7 +4187,8 @@
     },
     {
       "id": 65,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 380.815,
       "end": 381.854,
       "text": "It's hot.",
@@ -4139,7 +4207,8 @@
     },
     {
       "id": 66,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 381.854,
       "end": 388.01,
       "text": "时间：It's 8 o'clock. It's late. It's time to go.",
@@ -4198,7 +4267,8 @@
     },
     {
       "id": 67,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 388.01,
       "end": 389.402,
       "text": "It's 8 o'clock.",
@@ -4217,7 +4287,8 @@
     },
     {
       "id": 68,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 389.402,
       "end": 390.441,
       "text": "It's late.",
@@ -4236,7 +4307,8 @@
     },
     {
       "id": 69,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 390.441,
       "end": 391.896,
       "text": "It's time to go.",
@@ -4265,7 +4337,8 @@
     },
     {
       "id": 70,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 391.896,
       "end": 398.181,
       "text": "描述一个东西：It's good. It's new. It's expensive.",
@@ -4319,7 +4392,8 @@
     },
     {
       "id": 71,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 398.181,
       "end": 399.124,
       "text": "It's good.",
@@ -4338,7 +4412,8 @@
     },
     {
       "id": 72,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 399.124,
       "end": 400.099,
       "text": "It's new.",
@@ -4357,7 +4432,8 @@
     },
     {
       "id": 73,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 400.099,
       "end": 401.507,
       "text": "It's expensive.",
@@ -4376,7 +4452,8 @@
     },
     {
       "id": 74,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 401.507,
       "end": 408.687,
       "text": "描述一件事：It's okay. It's not a big deal. It's important.",
@@ -4450,7 +4527,8 @@
     },
     {
       "id": 75,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 408.687,
       "end": 409.822,
       "text": "It's okay.",
@@ -4469,7 +4547,8 @@
     },
     {
       "id": 76,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 409.822,
       "end": 411.453,
       "text": "It's not a big deal.",
@@ -4503,7 +4582,8 @@
     },
     {
       "id": 77,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 411.453,
       "end": 412.732,
       "text": "It's important.",
@@ -4522,7 +4602,8 @@
     },
     {
       "id": 78,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 412.732,
       "end": 426.692,
       "text": "注意，It's okay 是英语里非常常见的安慰用语，意思是\"没事\"、\"没关系\"。不要一个字一个字分析，把它当作一整块记住。",
@@ -4671,9 +4752,10 @@
     },
     {
       "id": 79,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 426.692,
-      "end": 432.561,
+      "end": 439.561,
       "text": "来，请直接说出英文。题目：今天天气很热。",
       "words": [
         {
@@ -4730,7 +4812,8 @@
     },
     {
       "id": 80,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 439.561,
       "end": 440.6,
       "text": "It's hot.",
@@ -4749,7 +4832,8 @@
     },
     {
       "id": 81,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 440.6,
       "end": 442.231,
       "text": "对，It's hot。",
@@ -4773,9 +4857,10 @@
     },
     {
       "id": 82,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 442.231,
-      "end": 444.758,
+      "end": 451.758,
       "text": "第二题：现在八点了。",
       "words": [
         {
@@ -4807,7 +4892,8 @@
     },
     {
       "id": 83,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 451.758,
       "end": 453.149,
       "text": "It's 8 o'clock.",
@@ -4826,7 +4912,8 @@
     },
     {
       "id": 84,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 453.149,
       "end": 455.58,
       "text": "很好，It's 8 o'clock。",
@@ -4860,9 +4947,10 @@
     },
     {
       "id": 85,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 455.58,
-      "end": 458.506,
+      "end": 465.506,
       "text": "第三题：这没什么大不了。",
       "words": [
         {
@@ -4904,7 +4992,8 @@
     },
     {
       "id": 86,
-      "type": "en",
+      "lang": "en",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 465.506,
       "end": 467.137,
       "text": "It's not a big deal.",
@@ -4938,7 +5027,8 @@
     },
     {
       "id": 87,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第4段 · It's：它不是\"它\"这么简单",
       "start": 467.137,
       "end": 469.456,
       "text": "对，It's not a big deal。",
@@ -4977,7 +5067,8 @@
     },
     {
       "id": 88,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 469.456,
       "end": 475.66,
       "text": "第四个核心块：I like。Like 不是\"像\"，这里是\"喜欢\"。",
@@ -5036,7 +5127,8 @@
     },
     {
       "id": 89,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 475.66,
       "end": 481.241,
       "text": "I like 后面可以直接加名词，表示喜欢某样东西。",
@@ -5100,7 +5192,8 @@
     },
     {
       "id": 90,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 481.241,
       "end": 482.648,
       "text": "I like coffee.",
@@ -5124,7 +5217,8 @@
     },
     {
       "id": 91,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 482.648,
       "end": 484.135,
       "text": "I like music.",
@@ -5148,7 +5242,8 @@
     },
     {
       "id": 92,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 484.135,
       "end": 485.655,
       "text": "I like this song.",
@@ -5177,7 +5272,8 @@
     },
     {
       "id": 93,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 485.655,
       "end": 487.126,
       "text": "I like your car.",
@@ -5206,7 +5302,8 @@
     },
     {
       "id": 94,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 487.126,
       "end": 496.257,
       "text": "I like 后面也可以加动作，表示喜欢做某事。这时动作要变成 -ing 形式。",
@@ -5305,7 +5402,8 @@
     },
     {
       "id": 95,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 496.257,
       "end": 497.68,
       "text": "I like driving.",
@@ -5329,7 +5427,8 @@
     },
     {
       "id": 96,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 497.68,
       "end": 498.975,
       "text": "I like reading.",
@@ -5353,7 +5452,8 @@
     },
     {
       "id": 97,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 498.975,
       "end": 500.734,
       "text": "I like talking to you.",
@@ -5387,7 +5487,8 @@
     },
     {
       "id": 98,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 500.734,
       "end": 511.928,
       "text": "注意 I like 和 I want 的区别。I like 是态度，I want 是欲望。先明确这一点，就不会混。",
@@ -5516,9 +5617,10 @@
     },
     {
       "id": 99,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 511.928,
-      "end": 517.828,
+      "end": 524.828,
       "text": "来，请直接说出英文。题目：我喜欢这杯咖啡。",
       "words": [
         {
@@ -5580,7 +5682,8 @@
     },
     {
       "id": 100,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 524.828,
       "end": 526.459,
       "text": "I like this coffee.",
@@ -5609,7 +5712,8 @@
     },
     {
       "id": 101,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 526.459,
       "end": 528.826,
       "text": "对，I like this coffee。",
@@ -5643,9 +5747,10 @@
     },
     {
       "id": 102,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 528.826,
-      "end": 531.337,
+      "end": 538.337,
       "text": "第二题：我喜欢开车。",
       "words": [
         {
@@ -5677,7 +5782,8 @@
     },
     {
       "id": 103,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 538.337,
       "end": 539.76,
       "text": "I like driving.",
@@ -5701,7 +5807,8 @@
     },
     {
       "id": 104,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 539.76,
       "end": 542.11,
       "text": "很好，I like driving。",
@@ -5735,9 +5842,10 @@
     },
     {
       "id": 105,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 542.11,
-      "end": 545.101,
+      "end": 552.101,
       "text": "第三题：我喜欢和你聊天。",
       "words": [
         {
@@ -5779,7 +5887,8 @@
     },
     {
       "id": 106,
-      "type": "en",
+      "lang": "en",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 552.101,
       "end": 553.86,
       "text": "I like talking to you.",
@@ -5813,7 +5922,8 @@
     },
     {
       "id": 107,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第5段 · I like：喜欢，是态度",
       "start": 553.86,
       "end": 556.338,
       "text": "对，I like talking to you。",
@@ -5852,7 +5962,8 @@
     },
     {
       "id": 108,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 556.338,
       "end": 563.118,
       "text": "第五个核心块：I want。Want 表示\"想要\"，目标很明确。",
@@ -5911,7 +6022,8 @@
     },
     {
       "id": 109,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 563.118,
       "end": 565.501,
       "text": "I want 后面加名词。",
@@ -5945,7 +6057,8 @@
     },
     {
       "id": 110,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 565.501,
       "end": 566.748,
       "text": "I want water.",
@@ -5969,7 +6082,8 @@
     },
     {
       "id": 111,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 566.748,
       "end": 568.156,
       "text": "I want a coffee.",
@@ -5998,7 +6112,8 @@
     },
     {
       "id": 112,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 568.156,
       "end": 569.563,
       "text": "I want this one.",
@@ -6027,7 +6142,8 @@
     },
     {
       "id": 113,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 569.563,
       "end": 570.97,
       "text": "I want that one.",
@@ -6056,7 +6172,8 @@
     },
     {
       "id": 114,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 570.97,
       "end": 576.551,
       "text": "I want 后面也可以加 to 加动作，表示想去做某事。",
@@ -6140,7 +6257,8 @@
     },
     {
       "id": 115,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 576.551,
       "end": 577.83,
       "text": "I want to go.",
@@ -6169,7 +6287,8 @@
     },
     {
       "id": 116,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 577.83,
       "end": 579.125,
       "text": "I want to sleep.",
@@ -6198,7 +6317,8 @@
     },
     {
       "id": 117,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 579.125,
       "end": 580.724,
       "text": "I want to talk to you.",
@@ -6237,7 +6357,8 @@
     },
     {
       "id": 118,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 580.724,
       "end": 591.102,
       "text": "对比：I like coffee 是我喜欢咖啡这个态度；I want coffee 是我现在想要一杯咖啡，目标明确。",
@@ -6356,7 +6477,8 @@
     },
     {
       "id": 119,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 591.102,
       "end": 602.888,
       "text": "在英语思维里，want 是一个很强的信号词。一旦说出 I want，对方就知道你接下来要说的是你的目标。",
@@ -6500,9 +6622,10 @@
     },
     {
       "id": 120,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 602.888,
-      "end": 608.261,
+      "end": 615.261,
       "text": "来，请直接说出英文。题目：我想喝水。",
       "words": [
         {
@@ -6554,7 +6677,8 @@
     },
     {
       "id": 121,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 615.261,
       "end": 616.508,
       "text": "I want water.",
@@ -6578,7 +6702,8 @@
     },
     {
       "id": 122,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 616.508,
       "end": 618.555,
       "text": "对，I want water。",
@@ -6607,9 +6732,10 @@
     },
     {
       "id": 123,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 618.555,
-      "end": 620.634,
+      "end": 627.634,
       "text": "第二题：我想走。",
       "words": [
         {
@@ -6641,7 +6767,8 @@
     },
     {
       "id": 124,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 627.634,
       "end": 628.913,
       "text": "I want to go.",
@@ -6670,7 +6797,8 @@
     },
     {
       "id": 125,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 628.913,
       "end": 631.136,
       "text": "很好，I want to go。",
@@ -6709,9 +6837,10 @@
     },
     {
       "id": 126,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 631.136,
-      "end": 633.71,
+      "end": 640.71,
       "text": "第三题：我想要那个。",
       "words": [
         {
@@ -6748,7 +6877,8 @@
     },
     {
       "id": 127,
-      "type": "en",
+      "lang": "en",
+      "section": "第6段 · I want：想要，是目标",
       "start": 640.71,
       "end": 642.117,
       "text": "I want that one.",
@@ -6777,7 +6907,8 @@
     },
     {
       "id": 128,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第6段 · I want：想要，是目标",
       "start": 642.117,
       "end": 644.292,
       "text": "对，I want that one。",
@@ -6811,7 +6942,8 @@
     },
     {
       "id": 129,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 644.292,
       "end": 647.314,
       "text": "第六个核心块：this 和 that。",
@@ -6845,7 +6977,8 @@
     },
     {
       "id": 130,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 647.314,
       "end": 661.466,
       "text": "这不是语法上的\"这个\"和\"那个\"死记。this 是你能立刻碰到、就在你面前的东西；that 是在远处、你需要指一下才能看到的东西。",
@@ -7019,7 +7152,8 @@
     },
     {
       "id": 131,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 661.466,
       "end": 662.937,
       "text": "This is my phone.",
@@ -7048,7 +7182,8 @@
     },
     {
       "id": 132,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 662.937,
       "end": 664.329,
       "text": "That is your bag.",
@@ -7077,7 +7212,8 @@
     },
     {
       "id": 133,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 664.329,
       "end": 665.56,
       "text": "This is good.",
@@ -7101,7 +7237,8 @@
     },
     {
       "id": 134,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 665.56,
       "end": 667.207,
       "text": "That is expensive.",
@@ -7125,7 +7262,8 @@
     },
     {
       "id": 135,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 667.207,
       "end": 671.892,
       "text": "this 和 that 也可以单独用，后面不加名词。",
@@ -7189,7 +7327,8 @@
     },
     {
       "id": 136,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 671.892,
       "end": 673.235,
       "text": "I like this.",
@@ -7213,7 +7352,8 @@
     },
     {
       "id": 137,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 673.235,
       "end": 674.467,
       "text": "I want that.",
@@ -7237,7 +7377,8 @@
     },
     {
       "id": 138,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 674.467,
       "end": 675.666,
       "text": "What's this?",
@@ -7256,7 +7397,8 @@
     },
     {
       "id": 139,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 675.666,
       "end": 676.801,
       "text": "What's that?",
@@ -7275,7 +7417,8 @@
     },
     {
       "id": 140,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 676.801,
       "end": 694.072,
       "text": "注意英语说话时的顺序。你想说\"这个很好\"，先把 this 丢出来：This is good。你想说\"那个太贵\"，That is expensive。核心词先说出来，后面再加判断。",
@@ -7469,9 +7612,10 @@
     },
     {
       "id": 141,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 694.072,
-      "end": 699.684,
+      "end": 706.684,
       "text": "来，请直接说出英文。题目：这是我的手机。",
       "words": [
         {
@@ -7533,7 +7677,8 @@
     },
     {
       "id": 142,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 706.684,
       "end": 708.156,
       "text": "This is my phone.",
@@ -7562,7 +7707,8 @@
     },
     {
       "id": 143,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 708.156,
       "end": 710.25,
       "text": "对，This is my phone。",
@@ -7596,9 +7742,10 @@
     },
     {
       "id": 144,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 710.25,
-      "end": 712.553,
+      "end": 719.553,
       "text": "第二题：那是你的包。",
       "words": [
         {
@@ -7640,7 +7787,8 @@
     },
     {
       "id": 145,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 719.553,
       "end": 720.944,
       "text": "That is your bag.",
@@ -7669,7 +7817,8 @@
     },
     {
       "id": 146,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 720.944,
       "end": 723.279,
       "text": "很好，That is your bag。",
@@ -7708,9 +7857,10 @@
     },
     {
       "id": 147,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 723.279,
-      "end": 725.805,
+      "end": 732.805,
       "text": "第三题：我想要这个。",
       "words": [
         {
@@ -7747,7 +7897,8 @@
     },
     {
       "id": 148,
-      "type": "en",
+      "lang": "en",
+      "section": "第7段 · this / that：近处和远处",
       "start": 732.805,
       "end": 734.053,
       "text": "I want this.",
@@ -7771,7 +7922,8 @@
     },
     {
       "id": 149,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第7段 · this / that：近处和远处",
       "start": 734.053,
       "end": 735.972,
       "text": "对，I want this。",
@@ -7800,7 +7952,8 @@
     },
     {
       "id": 150,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 735.972,
       "end": 740.289,
       "text": "第七个核心块：What's this / What's that / What's up?",
@@ -7849,7 +8002,8 @@
     },
     {
       "id": 151,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 740.289,
       "end": 745.662,
       "text": "What's 就是 What is 的缩读。问题是\"是什么\"。",
@@ -7913,7 +8067,8 @@
     },
     {
       "id": 152,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 745.662,
       "end": 746.861,
       "text": "What's this?",
@@ -7932,7 +8087,8 @@
     },
     {
       "id": 153,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 746.861,
       "end": 748.045,
       "text": "It's a phone.",
@@ -7956,7 +8112,8 @@
     },
     {
       "id": 154,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 748.045,
       "end": 749.18,
       "text": "What's that?",
@@ -7975,7 +8132,8 @@
     },
     {
       "id": 155,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 749.18,
       "end": 750.315,
       "text": "It's a car.",
@@ -7999,7 +8157,8 @@
     },
     {
       "id": 156,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 750.315,
       "end": 760.965,
       "text": "但 What's up? 不是真的在问\"上面有什么\"。这是一个固定搭配，相当于\"最近怎么样\"、\"忙什么呢\"。",
@@ -8113,7 +8272,8 @@
     },
     {
       "id": 157,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 760.965,
       "end": 763.172,
       "text": "A: Hey, what's up?",
@@ -8142,7 +8302,8 @@
     },
     {
       "id": 158,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 763.172,
       "end": 765.923,
       "text": "B: Not much, just driving.",
@@ -8176,7 +8337,8 @@
     },
     {
       "id": 159,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 765.923,
       "end": 778.252,
       "text": "这里 up 不是\"向上\"的意思，它就是这句话的固定一部分。不要去分析 up，把整个 What's up? 当作一个整体记住。",
@@ -8320,7 +8482,8 @@
     },
     {
       "id": 160,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 778.252,
       "end": 782.105,
       "text": "还有一组容易混的，我们之前也练过：",
@@ -8384,7 +8547,8 @@
     },
     {
       "id": 161,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 782.105,
       "end": 785.959,
       "text": "你什么时候来？核心词是 When。",
@@ -8423,7 +8587,8 @@
     },
     {
       "id": 162,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 785.959,
       "end": 787.222,
       "text": "How 是\"怎么\"。",
@@ -8447,7 +8612,8 @@
     },
     {
       "id": 163,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 787.222,
       "end": 789.253,
       "text": "How much 是\"多少钱\"。",
@@ -8481,7 +8647,8 @@
     },
     {
       "id": 164,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 789.253,
       "end": 791.3,
       "text": "What time 是\"几点\"。",
@@ -8510,7 +8677,8 @@
     },
     {
       "id": 165,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 791.3,
       "end": 792.691,
       "text": "When are you coming?",
@@ -8539,7 +8707,8 @@
     },
     {
       "id": 166,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 792.691,
       "end": 793.779,
       "text": "How are you?",
@@ -8563,7 +8732,8 @@
     },
     {
       "id": 167,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 793.779,
       "end": 795.106,
       "text": "How much is it?",
@@ -8592,7 +8762,8 @@
     },
     {
       "id": 168,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 795.106,
       "end": 796.481,
       "text": "What time is it?",
@@ -8621,7 +8792,8 @@
     },
     {
       "id": 169,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 796.481,
       "end": 811.161,
       "text": "注意它们的共同结构：核心疑问词先出来，然后补上句子的其余部分。When are you coming? 不是\"你什么时候来\"逐字翻，而是\"什么时候你来\"。",
@@ -8785,9 +8957,10 @@
     },
     {
       "id": 170,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 811.161,
-      "end": 816.502,
+      "end": 823.502,
       "text": "来，请直接说出英文。题目：最近怎么样？",
       "words": [
         {
@@ -8834,7 +9007,8 @@
     },
     {
       "id": 171,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 823.502,
       "end": 824.445,
       "text": "What's up?",
@@ -8853,7 +9027,8 @@
     },
     {
       "id": 172,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 824.445,
       "end": 826.044,
       "text": "对，What's up?",
@@ -8877,9 +9052,10 @@
     },
     {
       "id": 173,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 826.044,
-      "end": 828.267,
+      "end": 835.267,
       "text": "第二题：这是什么？",
       "words": [
         {
@@ -8911,7 +9087,8 @@
     },
     {
       "id": 174,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 835.267,
       "end": 836.466,
       "text": "What's this?",
@@ -8930,7 +9107,8 @@
     },
     {
       "id": 175,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 836.466,
       "end": 838.481,
       "text": "很好，What's this?",
@@ -8959,9 +9137,10 @@
     },
     {
       "id": 176,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 838.481,
-      "end": 840.736,
+      "end": 847.736,
       "text": "第三题：多少钱？",
       "words": [
         {
@@ -8988,7 +9167,8 @@
     },
     {
       "id": 177,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 847.736,
       "end": 849.063,
       "text": "How much is it?",
@@ -9017,7 +9197,8 @@
     },
     {
       "id": 178,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 849.063,
       "end": 851.126,
       "text": "对，How much is it?",
@@ -9051,9 +9232,10 @@
     },
     {
       "id": 179,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 851.126,
-      "end": 853.333,
+      "end": 860.333,
       "text": "第四题：几点了？",
       "words": [
         {
@@ -9080,7 +9262,8 @@
     },
     {
       "id": 180,
-      "type": "en",
+      "lang": "en",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 860.333,
       "end": 861.708,
       "text": "What time is it?",
@@ -9109,7 +9292,8 @@
     },
     {
       "id": 181,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第8段 · What's this / What's that / What's up?",
       "start": 861.708,
       "end": 863.883,
       "text": "对，What time is it?",
@@ -9143,7 +9327,8 @@
     },
     {
       "id": 182,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 863.883,
       "end": 875.732,
       "text": "现在我们来把今天复习的核心块组合起来。英语句子像乐高：一个底座，加上连接件，再拼上小零件。",
@@ -9277,7 +9462,8 @@
     },
     {
       "id": 183,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 875.732,
       "end": 879.905,
       "text": "底座就是\"谁做了什么\"或者\"什么东西怎么样\"。",
@@ -9341,7 +9527,8 @@
     },
     {
       "id": 184,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 879.905,
       "end": 880.833,
       "text": "I'm good.",
@@ -9360,7 +9547,8 @@
     },
     {
       "id": 185,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 880.833,
       "end": 881.856,
       "text": "You're here.",
@@ -9379,7 +9567,8 @@
     },
     {
       "id": 186,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 881.856,
       "end": 882.896,
       "text": "It's hot.",
@@ -9398,7 +9587,8 @@
     },
     {
       "id": 187,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 882.896,
       "end": 884.239,
       "text": "I like this.",
@@ -9422,7 +9612,8 @@
     },
     {
       "id": 188,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 884.239,
       "end": 891.739,
       "text": "连接件是 and, but, because, so 这些词，它们把两个想法连起来。",
@@ -9506,7 +9697,8 @@
     },
     {
       "id": 189,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 891.739,
       "end": 893.897,
       "text": "I'm tired, but I'm happy.",
@@ -9540,7 +9732,8 @@
     },
     {
       "id": 190,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 893.897,
       "end": 896.696,
       "text": "I like this, but it's expensive.",
@@ -9579,7 +9772,8 @@
     },
     {
       "id": 191,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 896.696,
       "end": 898.935,
       "text": "I want to go because it's late.",
@@ -9623,7 +9817,8 @@
     },
     {
       "id": 192,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 898.935,
       "end": 907.682,
       "text": "看出来了吗？每个小句子都是一个完整的块，英语就是把块按顺序排出来。",
@@ -9747,9 +9942,10 @@
     },
     {
       "id": 193,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 907.682,
-      "end": 914.43,
+      "end": 921.43,
       "text": "来，请直接说出英文。题目：我累了，但是我挺好的。",
       "words": [
         {
@@ -9811,7 +10007,8 @@
     },
     {
       "id": 194,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 921.43,
       "end": 923.557,
       "text": "I'm tired, but I'm good.",
@@ -9845,7 +10042,8 @@
     },
     {
       "id": 195,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 923.557,
       "end": 926.627,
       "text": "对，I'm tired, but I'm good。",
@@ -9884,9 +10082,10 @@
     },
     {
       "id": 196,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 926.627,
-      "end": 930.704,
+      "end": 937.704,
       "text": "第二题：我想要那个，但是太贵了。",
       "words": [
         {
@@ -9938,7 +10137,8 @@
     },
     {
       "id": 197,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 937.704,
       "end": 940.359,
       "text": "I want that, but it's expensive.",
@@ -9977,7 +10177,8 @@
     },
     {
       "id": 198,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 940.359,
       "end": 944.453,
       "text": "很好，I want that, but it's expensive。",
@@ -10026,9 +10227,10 @@
     },
     {
       "id": 199,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 944.453,
-      "end": 948.067,
+      "end": 955.067,
       "text": "第三题：我想走，因为太晚了。",
       "words": [
         {
@@ -10080,7 +10282,8 @@
     },
     {
       "id": 200,
-      "type": "en",
+      "lang": "en",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 955.067,
       "end": 957.305,
       "text": "I want to go because it's late.",
@@ -10124,7 +10327,8 @@
     },
     {
       "id": 201,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第9段 · 句子像乐高：把核心块拼起来",
       "start": 957.305,
       "end": 960.599,
       "text": "对，I want to go because it's late。",
@@ -10173,7 +10377,8 @@
     },
     {
       "id": 202,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 960.599,
       "end": 966.228,
       "text": "现在设想几个真实场景，不要翻译，直接反应。",
@@ -10227,9 +10432,10 @@
     },
     {
       "id": 203,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 966.228,
-      "end": 973.44,
+      "end": 980.44,
       "text": "场景一：你早上上车，同事发来消息\"What's up?\"。你怎么回？",
       "words": [
         {
@@ -10301,7 +10507,8 @@
     },
     {
       "id": 204,
-      "type": "en",
+      "lang": "en",
+      "section": "第10段 · 真实场景练习",
       "start": 980.44,
       "end": 983.878,
       "text": "Not much. I'm in the car.",
@@ -10340,7 +10547,8 @@
     },
     {
       "id": 205,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 983.878,
       "end": 989.779,
       "text": "很好，Not much. I'm in the car。简单自然。",
@@ -10399,9 +10607,10 @@
     },
     {
       "id": 206,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 989.779,
-      "end": 997.374,
+      "end": 1004.374,
       "text": "场景二：你在咖啡店里，服务员问你要什么。你说\"我想要一杯咖啡\"。",
       "words": [
         {
@@ -10493,7 +10702,8 @@
     },
     {
       "id": 207,
-      "type": "en",
+      "lang": "en",
+      "section": "第10段 · 真实场景练习",
       "start": 1004.374,
       "end": 1005.782,
       "text": "I want a coffee.",
@@ -10522,7 +10732,8 @@
     },
     {
       "id": 208,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1005.782,
       "end": 1007.94,
       "text": "对，I want a coffee。",
@@ -10556,9 +10767,10 @@
     },
     {
       "id": 209,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1007.94,
-      "end": 1015.936,
+      "end": 1022.936,
       "text": "场景三：朋友问你\"How much is it?\"。你看见标价二十块，说\"二十块\"。",
       "words": [
         {
@@ -10650,7 +10862,8 @@
     },
     {
       "id": 210,
-      "type": "en",
+      "lang": "en",
+      "section": "第10段 · 真实场景练习",
       "start": 1022.936,
       "end": 1024.119,
       "text": "It's twenty.",
@@ -10669,7 +10882,8 @@
     },
     {
       "id": 211,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1024.119,
       "end": 1030.979,
       "text": "对，It's twenty。英语里直接说 It's twenty，不用重复 yuan。",
@@ -10738,9 +10952,10 @@
     },
     {
       "id": 212,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1030.979,
-      "end": 1036.896,
+      "end": 1043.896,
       "text": "场景四：你孩子问你这是什么，你说\"这是一部手机\"。",
       "words": [
         {
@@ -10827,7 +11042,8 @@
     },
     {
       "id": 213,
-      "type": "en",
+      "lang": "en",
+      "section": "第10段 · 真实场景练习",
       "start": 1043.896,
       "end": 1045.079,
       "text": "It's a phone.",
@@ -10851,7 +11067,8 @@
     },
     {
       "id": 214,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1045.079,
       "end": 1046.79,
       "text": "对，It's a phone。",
@@ -10880,9 +11097,10 @@
     },
     {
       "id": 215,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1046.79,
-      "end": 1052.003,
+      "end": 1059.003,
       "text": "场景五：朋友问你什么时候到，你说\"我大概八点\"。",
       "words": [
         {
@@ -10949,7 +11167,8 @@
     },
     {
       "id": 216,
-      "type": "en",
+      "lang": "en",
+      "section": "第10段 · 真实场景练习",
       "start": 1059.003,
       "end": 1060.33,
       "text": "I'm around eight.",
@@ -10973,7 +11192,8 @@
     },
     {
       "id": 217,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第10段 · 真实场景练习",
       "start": 1060.33,
       "end": 1069.077,
       "text": "也可以简单说 I'll be there around eight。今天我们就用 I'm around eight 这种简单表达。",
@@ -11082,7 +11302,8 @@
     },
     {
       "id": 218,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1069.077,
       "end": 1084.189,
       "text": "接下来进入慢速跟读环节。我会先说一遍正常速度，然后说一遍很慢的速度，最后留几秒给你自己说。你不用追求完美，先开口。",
@@ -11261,7 +11482,8 @@
     },
     {
       "id": 219,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1084.189,
       "end": 1086.22,
       "text": "第一句：I'm good.",
@@ -11290,7 +11512,8 @@
     },
     {
       "id": 220,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1086.22,
       "end": 1087.147,
       "text": "I'm good.",
@@ -11309,9 +11532,10 @@
     },
     {
       "id": 221,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1087.147,
-      "end": 1088.075,
+      "end": 1094.075,
       "text": "I'm good.",
       "words": [
         {
@@ -11328,7 +11552,8 @@
     },
     {
       "id": 222,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1094.075,
       "end": 1096.105,
       "text": "第二句：You're right.",
@@ -11357,7 +11582,8 @@
     },
     {
       "id": 223,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1096.105,
       "end": 1097.161,
       "text": "You're right.",
@@ -11376,9 +11602,10 @@
     },
     {
       "id": 224,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1097.161,
-      "end": 1098.216,
+      "end": 1104.216,
       "text": "You're right.",
       "words": [
         {
@@ -11395,7 +11622,8 @@
     },
     {
       "id": 225,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1104.216,
       "end": 1106.807,
       "text": "第三句：It's time to go.",
@@ -11434,7 +11662,8 @@
     },
     {
       "id": 226,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1106.807,
       "end": 1108.262,
       "text": "It's time to go.",
@@ -11463,9 +11692,10 @@
     },
     {
       "id": 227,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1108.262,
-      "end": 1109.717,
+      "end": 1116.717,
       "text": "It's time to go.",
       "words": [
         {
@@ -11492,7 +11722,8 @@
     },
     {
       "id": 228,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1116.717,
       "end": 1119.435,
       "text": "第四句：I like this one.",
@@ -11531,7 +11762,8 @@
     },
     {
       "id": 229,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1119.435,
       "end": 1120.939,
       "text": "I like this one.",
@@ -11560,9 +11792,10 @@
     },
     {
       "id": 230,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1120.939,
-      "end": 1122.442,
+      "end": 1129.442,
       "text": "I like this one.",
       "words": [
         {
@@ -11589,7 +11822,8 @@
     },
     {
       "id": 231,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1129.442,
       "end": 1132.304,
       "text": "第五句：I want to talk to you.",
@@ -11638,7 +11872,8 @@
     },
     {
       "id": 232,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1132.304,
       "end": 1133.903,
       "text": "I want to talk to you.",
@@ -11677,9 +11912,10 @@
     },
     {
       "id": 233,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1133.903,
-      "end": 1135.502,
+      "end": 1142.502,
       "text": "I want to talk to you.",
       "words": [
         {
@@ -11716,7 +11952,8 @@
     },
     {
       "id": 234,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1142.502,
       "end": 1144.613,
       "text": "第六句：What's up?",
@@ -11745,7 +11982,8 @@
     },
     {
       "id": 235,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1144.613,
       "end": 1145.557,
       "text": "What's up?",
@@ -11764,9 +12002,10 @@
     },
     {
       "id": 236,
-      "type": "en",
+      "lang": "en",
+      "section": "第11段 · 慢速跟读：把声音刻进耳朵",
       "start": 1145.557,
-      "end": 1146.5,
+      "end": 1153.5,
       "text": "What's up?",
       "words": [
         {
@@ -11783,7 +12022,8 @@
     },
     {
       "id": 237,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1153.5,
       "end": 1156.906,
       "text": "现在讲几个中国人容易踩的小坑。",
@@ -11837,7 +12077,8 @@
     },
     {
       "id": 238,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1156.906,
       "end": 1169.635,
       "text": "第一个坑：想说\"我是中国人\"，直接说 I'm Chinese，不用加 a。Chinese 在这里是身份形容词，不是可数名词。",
@@ -11946,7 +12187,8 @@
     },
     {
       "id": 239,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1169.635,
       "end": 1170.962,
       "text": "I'm Chinese.",
@@ -11965,7 +12207,8 @@
     },
     {
       "id": 240,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1170.962,
       "end": 1172.241,
       "text": "I'm American.",
@@ -11984,7 +12227,8 @@
     },
     {
       "id": 241,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1172.241,
       "end": 1173.601,
       "text": "I'm Japanese.",
@@ -12003,7 +12247,8 @@
     },
     {
       "id": 242,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1173.601,
       "end": 1185.562,
       "text": "第二个坑：回答\"What's up?\"时，不要一个字一个字翻译\"上面有什么\"。直接用 Not much 或者 Nothing much 回应。",
@@ -12127,7 +12372,8 @@
     },
     {
       "id": 243,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1185.562,
       "end": 1186.505,
       "text": "What's up?",
@@ -12146,7 +12392,8 @@
     },
     {
       "id": 244,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1186.505,
       "end": 1187.657,
       "text": "Not much.",
@@ -12165,7 +12412,8 @@
     },
     {
       "id": 245,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1187.657,
       "end": 1188.936,
       "text": "Nothing much.",
@@ -12184,7 +12432,8 @@
     },
     {
       "id": 246,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1188.936,
       "end": 1194.389,
       "text": "第三个坑：I want 后面如果加动作，记得加 to。",
@@ -12248,7 +12497,8 @@
     },
     {
       "id": 247,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1194.389,
       "end": 1197.731,
       "text": "I want go.  ❌",
@@ -12277,7 +12527,8 @@
     },
     {
       "id": 248,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1197.731,
       "end": 1201.329,
       "text": "I want to go.  ✅",
@@ -12311,7 +12562,8 @@
     },
     {
       "id": 249,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1201.329,
       "end": 1204.671,
       "text": "I want sleep.  ❌",
@@ -12340,7 +12592,8 @@
     },
     {
       "id": 250,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1204.671,
       "end": 1208.285,
       "text": "I want to sleep.  ✅",
@@ -12374,7 +12627,8 @@
     },
     {
       "id": 251,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1208.285,
       "end": 1214.361,
       "text": "第四个坑：this 和 that 后面如果加 be 动词，不要漏掉。",
@@ -12443,7 +12697,8 @@
     },
     {
       "id": 252,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1214.361,
       "end": 1217.783,
       "text": "This my phone.  ❌",
@@ -12472,7 +12727,8 @@
     },
     {
       "id": 253,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1217.783,
       "end": 1221.573,
       "text": "This is my phone.  ✅",
@@ -12506,7 +12762,8 @@
     },
     {
       "id": 254,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1221.573,
       "end": 1224.947,
       "text": "That your bag.  ❌",
@@ -12535,7 +12792,8 @@
     },
     {
       "id": 255,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1224.947,
       "end": 1228.657,
       "text": "That is your bag.  ✅",
@@ -12569,9 +12827,10 @@
     },
     {
       "id": 256,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1228.657,
-      "end": 1234.51,
+      "end": 1241.51,
       "text": "来，请直接说出正确的英文。题目：我想睡觉。",
       "words": [
         {
@@ -12633,7 +12892,8 @@
     },
     {
       "id": 257,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1241.51,
       "end": 1242.805,
       "text": "I want to sleep.",
@@ -12662,7 +12922,8 @@
     },
     {
       "id": 258,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1242.805,
       "end": 1245.012,
       "text": "对，I want to sleep。",
@@ -12696,9 +12957,10 @@
     },
     {
       "id": 259,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1245.012,
-      "end": 1247.362,
+      "end": 1254.362,
       "text": "第二题：这是你的包。",
       "words": [
         {
@@ -12740,7 +13002,8 @@
     },
     {
       "id": 260,
-      "type": "en",
+      "lang": "en",
+      "section": "第12段 · 常见坑提醒",
       "start": 1254.362,
       "end": 1255.77,
       "text": "This is your bag.",
@@ -12769,7 +13032,8 @@
     },
     {
       "id": 261,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第12段 · 常见坑提醒",
       "start": 1255.77,
       "end": 1257.88,
       "text": "对，This is your bag。",
@@ -12803,7 +13067,8 @@
     },
     {
       "id": 262,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第13段 · 迷你情景剧",
       "start": 1257.88,
       "end": 1270.721,
       "text": "最后我们来听一段迷你情景剧，里面会出现今天所有的核心块。你不用每句都跟读，先熟悉这个声音到意思的流。",
@@ -12952,7 +13217,8 @@
     },
     {
       "id": 263,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第13段 · 迷你情景剧",
       "start": 1270.721,
       "end": 1275.422,
       "text": "场景：早上上班路上，你和朋友通电话。",
@@ -13001,7 +13267,8 @@
     },
     {
       "id": 264,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1275.422,
       "end": 1277.629,
       "text": "A: Hey, what's up?",
@@ -13030,7 +13297,8 @@
     },
     {
       "id": 265,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1277.629,
       "end": 1283.914,
       "text": "B: Not much. I'm in the car. I'm on my way.",
@@ -13094,7 +13362,8 @@
     },
     {
       "id": 266,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1283.914,
       "end": 1286.008,
       "text": "A: You're early today.",
@@ -13123,7 +13392,8 @@
     },
     {
       "id": 267,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1286.008,
       "end": 1291.429,
       "text": "B: Yeah, I want to get coffee first. Do you want one?",
@@ -13192,7 +13462,8 @@
     },
     {
       "id": 268,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1291.429,
       "end": 1294.18,
       "text": "A: Sure, I like coffee.",
@@ -13226,7 +13497,8 @@
     },
     {
       "id": 269,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1294.18,
       "end": 1300.352,
       "text": "B: This place is good. That one across the street is too expensive.",
@@ -13295,7 +13567,8 @@
     },
     {
       "id": 270,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1300.352,
       "end": 1302.255,
       "text": "A: How much is it?",
@@ -13329,7 +13602,8 @@
     },
     {
       "id": 271,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1302.255,
       "end": 1304.014,
       "text": "B: It's twenty.",
@@ -13353,7 +13627,8 @@
     },
     {
       "id": 272,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1304.014,
       "end": 1308.06,
       "text": "A: Okay. What time is it now?",
@@ -13397,7 +13672,8 @@
     },
     {
       "id": 273,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1308.06,
       "end": 1312.473,
       "text": "B: It's 8:15. We need to go.",
@@ -13441,7 +13717,8 @@
     },
     {
       "id": 274,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1312.473,
       "end": 1314.344,
       "text": "A: See you later.",
@@ -13470,7 +13747,8 @@
     },
     {
       "id": 275,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1314.344,
       "end": 1315.975,
       "text": "B: See you.",
@@ -13494,7 +13772,8 @@
     },
     {
       "id": 276,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第13段 · 迷你情景剧",
       "start": 1315.975,
       "end": 1328.576,
       "text": "好，刚才这段里，你听到了 I'm / You're / It's / I like / I want / this / that / What's up / How much / What time。它们都是我们已经学过的块。",
@@ -13673,9 +13952,10 @@
     },
     {
       "id": 277,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第13段 · 迷你情景剧",
       "start": 1328.576,
-      "end": 1334.637,
+      "end": 1342.637,
       "text": "来，请回答这个问题：刚才对话里，B 想先去做什么？",
       "words": [
         {
@@ -13752,7 +14032,8 @@
     },
     {
       "id": 278,
-      "type": "en",
+      "lang": "en",
+      "section": "第13段 · 迷你情景剧",
       "start": 1342.637,
       "end": 1344.428,
       "text": "B wants to get coffee.",
@@ -13786,7 +14067,8 @@
     },
     {
       "id": 279,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第13段 · 迷你情景剧",
       "start": 1344.428,
       "end": 1356.948,
       "text": "对，B wants to get coffee。注意这里不是 B want，是 B wants，因为 he / she 要用 wants。这个我们以后再专门练。",
@@ -13925,7 +14207,8 @@
     },
     {
       "id": 280,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1356.948,
       "end": 1369.165,
       "text": "这一段我们来做替换练习。我会给一个句型，然后换不同的词往里填。你不用每个都说，挑你能跟上的说。",
@@ -14094,7 +14377,8 @@
     },
     {
       "id": 281,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1369.165,
       "end": 1371.804,
       "text": "句型一：I'm + 状态",
@@ -14128,7 +14412,8 @@
     },
     {
       "id": 282,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1371.804,
       "end": 1372.827,
       "text": "I'm happy.",
@@ -14147,7 +14432,8 @@
     },
     {
       "id": 283,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1372.827,
       "end": 1373.931,
       "text": "I'm sad.",
@@ -14166,7 +14452,8 @@
     },
     {
       "id": 284,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1373.931,
       "end": 1374.97,
       "text": "I'm busy.",
@@ -14185,7 +14472,8 @@
     },
     {
       "id": 285,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1374.97,
       "end": 1375.962,
       "text": "I'm free.",
@@ -14204,7 +14492,8 @@
     },
     {
       "id": 286,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1375.962,
       "end": 1377.049,
       "text": "I'm tired.",
@@ -14223,7 +14512,8 @@
     },
     {
       "id": 287,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1377.049,
       "end": 1378.008,
       "text": "I'm ready.",
@@ -14242,9 +14532,10 @@
     },
     {
       "id": 288,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1378.008,
-      "end": 1381.047,
+      "end": 1388.047,
       "text": "你自己试一试：\"我准备好了\"。",
       "words": [
         {
@@ -14296,7 +14587,8 @@
     },
     {
       "id": 289,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1388.047,
       "end": 1389.006,
       "text": "I'm ready.",
@@ -14315,7 +14607,8 @@
     },
     {
       "id": 290,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1389.006,
       "end": 1391.565,
       "text": "句型二：You're + 状态",
@@ -14349,7 +14642,8 @@
     },
     {
       "id": 291,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1391.565,
       "end": 1392.556,
       "text": "You're good.",
@@ -14368,7 +14662,8 @@
     },
     {
       "id": 292,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1392.556,
       "end": 1393.548,
       "text": "You're bad.",
@@ -14387,7 +14682,8 @@
     },
     {
       "id": 293,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1393.548,
       "end": 1394.651,
       "text": "You're early.",
@@ -14406,7 +14702,8 @@
     },
     {
       "id": 294,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1394.651,
       "end": 1395.69,
       "text": "You're late.",
@@ -14425,7 +14722,8 @@
     },
     {
       "id": 295,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1395.69,
       "end": 1396.746,
       "text": "You're right.",
@@ -14444,7 +14742,8 @@
     },
     {
       "id": 296,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1396.746,
       "end": 1397.801,
       "text": "You're wrong.",
@@ -14463,9 +14762,10 @@
     },
     {
       "id": 297,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1397.801,
-      "end": 1400.903,
+      "end": 1407.903,
       "text": "你自己试一试：\"你说得不对\"。",
       "words": [
         {
@@ -14517,7 +14817,8 @@
     },
     {
       "id": 298,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1407.903,
       "end": 1408.959,
       "text": "You're wrong.",
@@ -14536,7 +14837,8 @@
     },
     {
       "id": 299,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1408.959,
       "end": 1411.725,
       "text": "句型三：It's + 描述",
@@ -14570,7 +14872,8 @@
     },
     {
       "id": 300,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1411.725,
       "end": 1412.669,
       "text": "It's good.",
@@ -14589,7 +14892,8 @@
     },
     {
       "id": 301,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1412.669,
       "end": 1413.692,
       "text": "It's bad.",
@@ -14608,7 +14912,8 @@
     },
     {
       "id": 302,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1413.692,
       "end": 1414.667,
       "text": "It's new.",
@@ -14627,7 +14932,8 @@
     },
     {
       "id": 303,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1414.667,
       "end": 1415.627,
       "text": "It's old.",
@@ -14646,7 +14952,8 @@
     },
     {
       "id": 304,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1415.627,
       "end": 1416.618,
       "text": "It's cheap.",
@@ -14665,7 +14972,8 @@
     },
     {
       "id": 305,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1416.618,
       "end": 1418.026,
       "text": "It's expensive.",
@@ -14684,9 +14992,10 @@
     },
     {
       "id": 306,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1418.026,
-      "end": 1420.952,
+      "end": 1427.952,
       "text": "你自己试一试：\"这个很贵\"。",
       "words": [
         {
@@ -14733,7 +15042,8 @@
     },
     {
       "id": 307,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1427.952,
       "end": 1429.359,
       "text": "It's expensive.",
@@ -14752,7 +15062,8 @@
     },
     {
       "id": 308,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1429.359,
       "end": 1432.925,
       "text": "句型四：I like + 名词 / -ing",
@@ -14796,7 +15107,8 @@
     },
     {
       "id": 309,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1432.925,
       "end": 1434.268,
       "text": "I like tea.",
@@ -14820,7 +15132,8 @@
     },
     {
       "id": 310,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1434.268,
       "end": 1435.675,
       "text": "I like coffee.",
@@ -14844,7 +15157,8 @@
     },
     {
       "id": 311,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1435.675,
       "end": 1437.147,
       "text": "I like dogs.",
@@ -14868,7 +15182,8 @@
     },
     {
       "id": 312,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1437.147,
       "end": 1438.554,
       "text": "I like cats.",
@@ -14892,7 +15207,8 @@
     },
     {
       "id": 313,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1438.554,
       "end": 1439.849,
       "text": "I like reading.",
@@ -14916,7 +15232,8 @@
     },
     {
       "id": 314,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1439.849,
       "end": 1441.272,
       "text": "I like driving.",
@@ -14940,9 +15257,10 @@
     },
     {
       "id": 315,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1441.272,
-      "end": 1444.231,
+      "end": 1451.231,
       "text": "你自己试一试：\"我喜欢茶\"。",
       "words": [
         {
@@ -14989,7 +15307,8 @@
     },
     {
       "id": 316,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1451.231,
       "end": 1452.574,
       "text": "I like tea.",
@@ -15013,7 +15332,8 @@
     },
     {
       "id": 317,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1452.574,
       "end": 1455.788,
       "text": "句型五：I want + 名词 / to",
@@ -15057,7 +15377,8 @@
     },
     {
       "id": 318,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1455.788,
       "end": 1456.971,
       "text": "I want tea.",
@@ -15081,7 +15402,8 @@
     },
     {
       "id": 319,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1456.971,
       "end": 1458.283,
       "text": "I want coffee.",
@@ -15105,7 +15427,8 @@
     },
     {
       "id": 320,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1458.283,
       "end": 1459.642,
       "text": "I want a break.",
@@ -15134,7 +15457,8 @@
     },
     {
       "id": 321,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1459.642,
       "end": 1460.889,
       "text": "I want to eat.",
@@ -15163,7 +15487,8 @@
     },
     {
       "id": 322,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1460.889,
       "end": 1462.216,
       "text": "I want to leave.",
@@ -15192,7 +15517,8 @@
     },
     {
       "id": 323,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1462.216,
       "end": 1463.576,
       "text": "I want to stay.",
@@ -15221,9 +15547,10 @@
     },
     {
       "id": 324,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1463.576,
-      "end": 1466.518,
+      "end": 1473.518,
       "text": "你自己试一试：\"我想休息\"。",
       "words": [
         {
@@ -15270,7 +15597,8 @@
     },
     {
       "id": 325,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1473.518,
       "end": 1474.877,
       "text": "I want a break.",
@@ -15299,7 +15627,8 @@
     },
     {
       "id": 326,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1474.877,
       "end": 1477.564,
       "text": "句型六：this / that 对比",
@@ -15333,7 +15662,8 @@
     },
     {
       "id": 327,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1477.564,
       "end": 1478.795,
       "text": "This is good.",
@@ -15357,7 +15687,8 @@
     },
     {
       "id": 328,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1478.795,
       "end": 1480.01,
       "text": "That is good.",
@@ -15381,7 +15712,8 @@
     },
     {
       "id": 329,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1480.01,
       "end": 1481.257,
       "text": "I want this.",
@@ -15405,7 +15737,8 @@
     },
     {
       "id": 330,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1481.257,
       "end": 1482.489,
       "text": "I want that.",
@@ -15429,7 +15762,8 @@
     },
     {
       "id": 331,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1482.489,
       "end": 1483.992,
       "text": "I like this one.",
@@ -15458,7 +15792,8 @@
     },
     {
       "id": 332,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1483.992,
       "end": 1485.495,
       "text": "I like that one.",
@@ -15487,9 +15822,10 @@
     },
     {
       "id": 333,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1485.495,
-      "end": 1488.565,
+      "end": 1495.565,
       "text": "你自己试一试：\"我喜欢那个\"。",
       "words": [
         {
@@ -15536,7 +15872,8 @@
     },
     {
       "id": 334,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1495.565,
       "end": 1497.068,
       "text": "I like that one.",
@@ -15565,7 +15902,8 @@
     },
     {
       "id": 335,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1497.068,
       "end": 1500.666,
       "text": "句型七：What's up / What time / How much",
@@ -15614,7 +15952,8 @@
     },
     {
       "id": 336,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1500.666,
       "end": 1501.61,
       "text": "What's up?",
@@ -15633,7 +15972,8 @@
     },
     {
       "id": 337,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1501.61,
       "end": 1502.985,
       "text": "What time is it?",
@@ -15662,7 +16002,8 @@
     },
     {
       "id": 338,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1502.985,
       "end": 1504.312,
       "text": "How much is it?",
@@ -15691,7 +16032,8 @@
     },
     {
       "id": 339,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1504.312,
       "end": 1505.512,
       "text": "What's this?",
@@ -15710,7 +16052,8 @@
     },
     {
       "id": 340,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1505.512,
       "end": 1506.647,
       "text": "What's that?",
@@ -15729,9 +16072,10 @@
     },
     {
       "id": 341,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第14段 · 大量替换练习",
       "start": 1506.647,
-      "end": 1509.461,
+      "end": 1516.461,
       "text": "你自己试一试：\"那是什么？\"",
       "words": [
         {
@@ -15778,7 +16122,8 @@
     },
     {
       "id": 342,
-      "type": "en",
+      "lang": "en",
+      "section": "第14段 · 大量替换练习",
       "start": 1516.461,
       "end": 1517.597,
       "text": "What's that?",
@@ -15797,7 +16142,8 @@
     },
     {
       "id": 343,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1517.597,
       "end": 1524.057,
       "text": "再来几组真实场景。你不需要完美，能抓住核心就行。",
@@ -15881,9 +16227,10 @@
     },
     {
       "id": 344,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1524.057,
-      "end": 1528.71,
+      "end": 1535.71,
       "text": "场景一：你到朋友家，他开门说\"你来了\"。",
       "words": [
         {
@@ -15950,7 +16297,8 @@
     },
     {
       "id": 345,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1535.71,
       "end": 1536.734,
       "text": "You're here.",
@@ -15969,7 +16317,8 @@
     },
     {
       "id": 346,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1536.734,
       "end": 1538.317,
       "text": "对，You're here。",
@@ -15993,9 +16342,10 @@
     },
     {
       "id": 347,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1538.317,
-      "end": 1544.617,
+      "end": 1551.617,
       "text": "场景二：你点了一杯咖啡，服务员递给你，你说\"我想要这个\"。",
       "words": [
         {
@@ -16087,7 +16437,8 @@
     },
     {
       "id": 348,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1551.617,
       "end": 1552.865,
       "text": "I want this.",
@@ -16111,7 +16462,8 @@
     },
     {
       "id": 349,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1552.865,
       "end": 1554.783,
       "text": "对，I want this。",
@@ -16140,9 +16492,10 @@
     },
     {
       "id": 350,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1554.783,
-      "end": 1560.188,
+      "end": 1567.188,
       "text": "场景三：朋友穿了一件新外套，你说\"这个真不错\"。",
       "words": [
         {
@@ -16219,7 +16572,8 @@
     },
     {
       "id": 351,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1567.188,
       "end": 1568.564,
       "text": "This is nice.",
@@ -16243,7 +16597,8 @@
     },
     {
       "id": 352,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1568.564,
       "end": 1570.61,
       "text": "对，This is nice。",
@@ -16272,9 +16627,10 @@
     },
     {
       "id": 353,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1570.61,
-      "end": 1576.095,
+      "end": 1583.095,
       "text": "场景四：你打电话问孩子在哪，他说\"我在学校\"。",
       "words": [
         {
@@ -16351,7 +16707,8 @@
     },
     {
       "id": 354,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1583.095,
       "end": 1584.311,
       "text": "I'm at school.",
@@ -16375,7 +16732,8 @@
     },
     {
       "id": 355,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1584.311,
       "end": 1586.293,
       "text": "对，I'm at school。",
@@ -16404,9 +16762,10 @@
     },
     {
       "id": 356,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1586.293,
-      "end": 1592.53,
+      "end": 1599.53,
       "text": "场景五：朋友问你周末打算干嘛，你说\"我想待在家里\"。",
       "words": [
         {
@@ -16488,7 +16847,8 @@
     },
     {
       "id": 357,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1599.53,
       "end": 1601.097,
       "text": "I want to stay home.",
@@ -16522,7 +16882,8 @@
     },
     {
       "id": 358,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1601.097,
       "end": 1603.48,
       "text": "对，I want to stay home。",
@@ -16561,9 +16922,10 @@
     },
     {
       "id": 359,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1603.48,
-      "end": 1608.549,
+      "end": 1615.549,
       "text": "场景六：同事说\"外面下雨了\"，用英语怎么说？",
       "words": [
         {
@@ -16625,7 +16987,8 @@
     },
     {
       "id": 360,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1615.549,
       "end": 1616.636,
       "text": "It's raining.",
@@ -16644,7 +17007,8 @@
     },
     {
       "id": 361,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1616.636,
       "end": 1624.344,
       "text": "对，It's raining。这是今天的新表达，但很容易：It's + 动词 ing。",
@@ -16733,9 +17097,10 @@
     },
     {
       "id": 362,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1624.344,
-      "end": 1630.084,
+      "end": 1637.084,
       "text": "场景七：你想让朋友看远处一辆车，说\"那是一辆车\"。",
       "words": [
         {
@@ -16827,7 +17192,8 @@
     },
     {
       "id": 363,
-      "type": "en",
+      "lang": "en",
+      "section": "第15段 · 更多真实场景",
       "start": 1637.084,
       "end": 1638.316,
       "text": "That's a car.",
@@ -16851,7 +17217,8 @@
     },
     {
       "id": 364,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第15段 · 更多真实场景",
       "start": 1638.316,
       "end": 1644.328,
       "text": "对，That's a car。That is 缩写成 That's，更自然。",
@@ -16915,7 +17282,8 @@
     },
     {
       "id": 365,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1644.328,
       "end": 1660.047,
       "text": "最后这一段，你自己当自己的老师。我会给你中文意思，你直接说出英文，然后我再给答案。这部分稍微长一点，让你路上的时间更有价值。",
@@ -17109,9 +17477,10 @@
     },
     {
       "id": 366,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1660.047,
-      "end": 1662.302,
+      "end": 1670.302,
       "text": "第一题：我挺好的。",
       "words": [
         {
@@ -17133,7 +17502,8 @@
     },
     {
       "id": 367,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1670.302,
       "end": 1671.229,
       "text": "I'm good.",
@@ -17152,7 +17522,8 @@
     },
     {
       "id": 368,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1671.229,
       "end": 1672.189,
       "text": "I'm good。",
@@ -17171,9 +17542,10 @@
     },
     {
       "id": 369,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1672.189,
-      "end": 1674.38,
+      "end": 1682.38,
       "text": "第二题：你是对的。",
       "words": [
         {
@@ -17210,7 +17582,8 @@
     },
     {
       "id": 370,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1682.38,
       "end": 1683.435,
       "text": "You're right.",
@@ -17229,7 +17602,8 @@
     },
     {
       "id": 371,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1683.435,
       "end": 1684.442,
       "text": "You're right。",
@@ -17248,9 +17622,10 @@
     },
     {
       "id": 372,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1684.442,
-      "end": 1686.793,
+      "end": 1694.793,
       "text": "第三题：天很热。",
       "words": [
         {
@@ -17282,7 +17657,8 @@
     },
     {
       "id": 373,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1694.793,
       "end": 1695.833,
       "text": "It's hot.",
@@ -17301,7 +17677,8 @@
     },
     {
       "id": 374,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1695.833,
       "end": 1696.856,
       "text": "It's hot。",
@@ -17320,9 +17697,10 @@
     },
     {
       "id": 375,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1696.856,
-      "end": 1699.43,
+      "end": 1707.43,
       "text": "第四题：我喜欢开车。",
       "words": [
         {
@@ -17354,7 +17732,8 @@
     },
     {
       "id": 376,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1707.43,
       "end": 1708.854,
       "text": "I like driving.",
@@ -17378,7 +17757,8 @@
     },
     {
       "id": 377,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1708.854,
       "end": 1710.325,
       "text": "I like driving。",
@@ -17402,9 +17782,10 @@
     },
     {
       "id": 378,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1710.325,
-      "end": 1712.739,
+      "end": 1720.739,
       "text": "第五题：我想喝水。",
       "words": [
         {
@@ -17436,7 +17817,8 @@
     },
     {
       "id": 379,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1720.739,
       "end": 1721.987,
       "text": "I want water.",
@@ -17460,7 +17842,8 @@
     },
     {
       "id": 380,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1721.987,
       "end": 1723.378,
       "text": "I want water。",
@@ -17484,9 +17867,10 @@
     },
     {
       "id": 381,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1723.378,
-      "end": 1726.048,
+      "end": 1734.048,
       "text": "第六题：这是我的手机。",
       "words": [
         {
@@ -17528,7 +17912,8 @@
     },
     {
       "id": 382,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1734.048,
       "end": 1735.52,
       "text": "This is my phone.",
@@ -17557,7 +17942,8 @@
     },
     {
       "id": 383,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1735.52,
       "end": 1736.975,
       "text": "This is my phone。",
@@ -17586,9 +17972,10 @@
     },
     {
       "id": 384,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1736.975,
-      "end": 1739.245,
+      "end": 1747.245,
       "text": "第七题：那是什么？",
       "words": [
         {
@@ -17620,7 +18007,8 @@
     },
     {
       "id": 385,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1747.245,
       "end": 1748.381,
       "text": "What's that?",
@@ -17639,7 +18027,8 @@
     },
     {
       "id": 386,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1748.381,
       "end": 1749.452,
       "text": "What's that?",
@@ -17658,9 +18047,10 @@
     },
     {
       "id": 387,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1749.452,
-      "end": 1751.899,
+      "end": 1759.899,
       "text": "第八题：最近怎么样？",
       "words": [
         {
@@ -17687,7 +18077,8 @@
     },
     {
       "id": 388,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1759.899,
       "end": 1760.842,
       "text": "What's up?",
@@ -17706,7 +18097,8 @@
     },
     {
       "id": 389,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1760.842,
       "end": 1761.834,
       "text": "What's up?",
@@ -17725,9 +18117,10 @@
     },
     {
       "id": 390,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1761.834,
-      "end": 1764.104,
+      "end": 1772.104,
       "text": "第九题：多少钱？",
       "words": [
         {
@@ -17754,7 +18147,8 @@
     },
     {
       "id": 391,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1772.104,
       "end": 1773.432,
       "text": "How much is it?",
@@ -17783,7 +18177,8 @@
     },
     {
       "id": 392,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1773.432,
       "end": 1774.903,
       "text": "How much is it?",
@@ -17812,9 +18207,10 @@
     },
     {
       "id": 393,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1774.903,
-      "end": 1777.078,
+      "end": 1785.078,
       "text": "第十题：几点了？",
       "words": [
         {
@@ -17841,7 +18237,8 @@
     },
     {
       "id": 394,
-      "type": "en",
+      "lang": "en",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1785.078,
       "end": 1786.453,
       "text": "What time is it?",
@@ -17870,7 +18267,8 @@
     },
     {
       "id": 395,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1786.453,
       "end": 1788.036,
       "text": "What time is it?",
@@ -17899,7 +18297,8 @@
     },
     {
       "id": 396,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第16段 · 通勤路上自问自答",
       "start": 1788.036,
       "end": 1793.825,
       "text": "如果你这十题都能说出来，说明今天的复习目标达到了。",
@@ -17988,7 +18387,8 @@
     },
     {
       "id": 397,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1793.825,
       "end": 1798.782,
       "text": "好，我们来快速回顾今天复习的七个核心块。",
@@ -18052,7 +18452,8 @@
     },
     {
       "id": 398,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1798.782,
       "end": 1808.952,
       "text": "第一，I'm 表示我现在的状态、身份或位置：I'm good. I'm a dad. I'm in the car。",
@@ -18156,7 +18557,8 @@
     },
     {
       "id": 399,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1808.952,
       "end": 1816.516,
       "text": "第二，You're 是对方的版本：You're late. You're right. You're in Shanghai。",
@@ -18230,7 +18632,8 @@
     },
     {
       "id": 400,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1816.516,
       "end": 1829.164,
       "text": "第三，It's 万能描述块，可以指天气、时间、事情或东西：It's hot. It's 8 o'clock. It's not a big deal。",
@@ -18354,7 +18757,8 @@
     },
     {
       "id": 401,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1829.164,
       "end": 1838.679,
       "text": "第四，I like 表示态度，后接名词或 -ing 动作：I like coffee. I like driving。",
@@ -18453,7 +18857,8 @@
     },
     {
       "id": 402,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1838.679,
       "end": 1847.618,
       "text": "第五，I want 表示目标，后接名词或 to 动作：I want water. I want to go。",
@@ -18557,7 +18962,8 @@
     },
     {
       "id": 403,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1847.618,
       "end": 1855.166,
       "text": "第六，this / that 区分近处和远处：This is my phone. That is your bag。",
@@ -18641,7 +19047,8 @@
     },
     {
       "id": 404,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1855.166,
       "end": 1868.102,
       "text": "第七，What's this / What's that / What's up? 注意 What's up 是固定搭配，等于\"最近怎么样\"。How much is it? What time is it?",
@@ -18775,7 +19182,8 @@
     },
     {
       "id": 405,
-      "type": "zh",
+      "lang": "zh",
+      "section": "第17段 · 今天核心回顾",
       "start": 1868.102,
       "end": 1880.607,
       "text": "最后记住一句话：英语是结果先行，先抛核心词，再补背景。句子像乐高，核心块 + 连接词 + 细节。",
@@ -18899,7 +19307,8 @@
     },
     {
       "id": 406,
-      "type": "zh",
+      "lang": "zh",
+      "section": "结尾",
       "start": 1880.607,
       "end": 1888.219,
       "text": "今天的通勤英语就到这里。你做得很好，能开口就已经是胜利。",
@@ -18998,7 +19407,8 @@
     },
     {
       "id": 407,
-      "type": "zh",
+      "lang": "zh",
+      "section": "结尾",
       "start": 1888.219,
       "end": 1900.404,
       "text": "明天我们会继续复习并加入新的核心块。下次打开这个网站时，音频会自动从你离开的位置继续播放。",
@@ -19132,7 +19542,8 @@
     },
     {
       "id": 408,
-      "type": "zh",
+      "lang": "zh",
+      "section": "结尾",
       "start": 1900.404,
       "end": 1905.313,
       "text": "如果你在路上，注意安全。我们明天见。",
@@ -19186,7 +19597,8 @@
     },
     {
       "id": 409,
-      "type": "en",
+      "lang": "en",
+      "section": "结尾",
       "start": 1905.313,
       "end": 1906.896,
       "text": "See you next time.",
